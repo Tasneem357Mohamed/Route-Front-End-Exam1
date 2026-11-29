@@ -1,0 +1,104 @@
+@media screen and (max-width:1400px)
+{
+    .w-xl-100
+    {
+        width: 100% !important;
+    }
+    div.dropdown-menu
+    {
+        transform: translateX(calc(-70.5% + 10vw));
+    }
+}
+/* Start Large View */
+@media screen and (max-width:1179px)
+{
+    .w-lg-55
+    {
+        width: 55% !important;
+    }
+    .vw-lg-95
+    {
+        width: 95vw !important;
+    }
+    .w-lg-87
+    {
+        width: 87% !important;
+    }
+    .w-lg-70
+    {
+        width: 70% !important;
+    }
+    .w-lg-67
+    {
+        width: 67% !important;
+    }
+    div.dropdown-menu
+    {
+        transform: translateX(calc(-45.5% + 0.1vw));
+    }
+}
+/* Start Medium View */
+@media screen and (max-width:991px) 
+{
+    .w-md-77
+    {
+        width: 77% !important;
+    }
+    .w-md-80
+    {
+        width: 80% !important;
+    }
+    .w-md-90
+    {
+        width: 95% !important;
+    }
+    .ms-md-6
+    {
+        margin-left: 3.5rem;
+    }
+    .me-md-6
+    {
+        padding-inline: 3.5rem;
+    }
+    .h-400p
+    {
+        height: 400px !important;
+    }
+    div.dropdown-menu
+    {
+        transform: translateX(0);
+    }
+    .bg-gray-md-50
+    {
+        background-color: rgba(249, 250, 251 , 1) !important;
+    }
+    .mt-md-80p
+    {
+        margin-top: 80px;
+    }
+    a.link-nondrop.active:after , li.nav-item:hover::after
+    {
+        width: 0;
+    }
+}
+/* Start Small View */
+@media screen and (max-width:768px)
+{
+    .w-sm-87
+    {
+        width: calc(87% + 4vw) !important;
+    }
+    .w-sm-100
+    {
+        width: 100% !important;
+    }
+}
+/* Start Extra Small View */
+@media screen and (max-width:576px)
+{
+    .display-sm-6 
+    {
+        line-height: 1.2 !important;
+        font-size: calc(1.425rem + 2.3vw);
+    }
+}
